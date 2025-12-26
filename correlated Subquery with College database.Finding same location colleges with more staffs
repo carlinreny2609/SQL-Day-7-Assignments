@@ -1,0 +1,6 @@
+select 
+c1.college_code,
+c1.location,
+c1.StaffsAvailable
+from collegelistmultisubquery c1
+where c1.StaffsAvailable >( select min(c2.StaffsAvailable) from collegelistmultisubquery c2 where c1.location = c2.location);
