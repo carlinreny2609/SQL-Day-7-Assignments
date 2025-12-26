@@ -1,0 +1,3 @@
+select food_id, Product_Details ,price
+from zomato
+where Price > (select min(Price) from zomato);
