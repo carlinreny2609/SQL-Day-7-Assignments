@@ -1,0 +1,3 @@
+select college_name,Courses,location
+from collegelist
+where location in( select location from collegelistmultisubquery where StaffsAvailable > 130);
